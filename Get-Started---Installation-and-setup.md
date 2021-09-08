@@ -7,5 +7,7 @@
 - Install docker-compose
   - For Ubuntu (and Linux distros) - [Install docker-compose on Linux](https://docs.docker.com/compose/install/)
   - For Windows and Mac - 
+
 #Steps
-- Clone the repo
+- Clone the repo : https://github.com/kartik4949/AutoDeploy
+- Setup [configuration](https://google.com)
