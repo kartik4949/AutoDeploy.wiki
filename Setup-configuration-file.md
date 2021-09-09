@@ -47,7 +47,7 @@
     - reference_data: 'structured_ref.npy'
     - type: 'info'
 
-  - custom_metrics: Name of the custom metric function defined in [custom_metrics.py](custom_metrics.py) 
+  - custom_metrics: Name of the custom metric function defined in [custom_metrics.py](custom_metrics.py) Eg. 'custom_metric_1'
 
 
     - metrics:
