@@ -6,6 +6,9 @@
 
 ## Parameter definitions
 
+- dependency: Path where model file, preprocess, postprocess and custom_metrics may be found in the container. 
+  - path: '/app/model_dependencies'
+
 - model: **Model Parameters**
   - model_type: Type of model - Options : ['sklearn', 'onnx']
   - model_path: Names of the model file Eg : ['horse_zebra_1.onnx', 'horse_zebra_2.onnx', 'horse_zebra_3.onnx']
@@ -29,8 +32,10 @@
   - probablity: 'float'
   - status: 'int'
 
-- dependency: Path where model file, preprocess, postprocess and custom_metrics may be found in the container. 
-  - path: '/app/model_dependencies'
+
+- preprocess : The custom data preprocessing function to call in [preprocess.py](dadsa) Eg. 'preprocess_1'
+
+- postprocess : The custom data postprocessing function to call in [postprocess.py](dadsa) Eg. 'postprocess_1'
 
 - monitor: Monitoring configuration parameters
   - server: 
@@ -42,8 +47,7 @@
     - reference_data: 'structured_ref.npy'
     - type: 'info'
 
-  - custom_metrics:
-    - names : [] - List of metric names defined in custom metrics 
+  - custom_metrics: Name of the custom metric function defined in [custom_metrics.py](custom_metrics.py) 
 
 
     - metrics:
